@@ -2,9 +2,7 @@
 
 Materiales del taller *From Tokens to Circuits*: una introducción a cómo funciona un transformer por dentro y a las herramientas básicas de la interpretabilidad mecanicista.
 
-Impartido en el **DevFest 2026 Ourense** ([GDG Ourense](https://gdgourense.es)), el 7 de noviembre de 2026, en la ESEI (Ourense).
-
-Vídeo: próximamente
+Vídeo: https://www.youtube.com/watch?v=hYvaofchimc
 
 ## Contenido
 
@@ -61,15 +59,15 @@ La parte 1 descarga sola el corpus Tiny Shakespeare. La parte 2 descarga GPT-2 s
 Ruben Fernandez Boullon — PhD student in mechanistic interpretability of LLMs, lead of GDG Ourense
 
 - [GitHub](https://github.com/rubenfb23)
-- [X](https://x.com/rubenfb_23)
+- [X](https://x.com/rubenfb)
 - [YouTube](https://www.youtube.com/@rubenfbyt)
 
 ---
 
 ## English
 
-Notebooks and slides from the workshop *From Tokens to Circuits*, an introduction to how a transformer works and to the basic tools of mechanistic interpretability. Given at DevFest 2026 Ourense (GDG Ourense, ESEI, 7 November 2026).
+Notebooks and slides from the workshop *From Tokens to Circuits*, an introduction to how a transformer works and to the basic tools of mechanistic interpretability.
 
 Part 1 builds a small GPT from tokens, BPE, embeddings and attention, and pretrains it briefly on Shakespeare. Part 2 opens GPT-2 small with TransformerLens and walks through logit lens, induction heads, ablation, activation patching and steering.
 
-Video: coming soon. Code is MIT; slides are CC BY 4.0.
+Video: https://www.youtube.com/watch?v=hYvaofchimc. Code is MIT; slides are CC BY 4.0.
